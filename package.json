@@ -6,13 +6,15 @@
   "scripts": {
     "sample-test": "npx browserstack-node-sdk playwright test --config=./playwright.config.js",
     "sample-local-test": "npx browserstack-node-sdk playwright test --config=./playwright.local.config.js",
+    "playwright": "npx browserstack-node-sdk playwright test --config=./playwright2.config.js",
+    "amazon": "npx browserstack-node-sdk playwright test --config=./amazon.config.js",
     "postinstall": "npm update browserstack-node-sdk"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "devDependencies": {
-    "@playwright/test": "latest",
+    "@playwright/test": "^1.53.2",
     "browserstack-node-sdk": "latest"
   }
 }
